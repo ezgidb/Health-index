@@ -1,0 +1,8 @@
+[project]
+name = "health-index"
+version = "0.1.0"
+description = "Veri merkezi ekipmanları için izolasyon sağlık indeksi servisi"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
